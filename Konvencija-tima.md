@@ -1,9 +1,9 @@
 ## Konvencije 
 
 <details>
- <summary> Imenovanje grana </summary> <br>
+ <summary> Imenovanje grana i PR-ova </summary> <br>
   
-Grane imenovati u formatu prefiks-opis, gdje je:
+Grane i PR-ove imenovati u formatu prefiks-opis, gdje je:
 </br>
 * Prefiks neka od mogućih riječi: <br> - *feature* za rad na funkcionalnosti <br> - *bugfix* za bugove <br> - *hotfix* za jako hitne ispravke<br> - *refactor* za refaktorisanje <br> - *documentation* za dodavanje dokumentacije <br> Po potrebi možemo dodati još prefiksa (npr. za refaktorisanje, dodavanje testova ili tako nešto).
 * Opis ima maksimalno par riječi na engleskom
